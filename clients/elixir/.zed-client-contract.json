@@ -1,0 +1,10 @@
+{
+  "apiSurface": "clients/api-surface.json",
+  "apiSurfaceSha256": "a144008c35c3388c1722fe7a95e6762399e9ecaeb7cbba0d99ac9df91e13c9a6",
+  "coordinate": "anticaptrad/act-clients",
+  "runtime": "elixir",
+  "schemaId": "https://zpkg.tech/schemas/client-api.schema.json",
+  "schemaVersion": 1,
+  "target": "elixir",
+  "zedTarget": "elixir"
+}
